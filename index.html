@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Biglietto treno</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Carcola il prezzo del tuo Biglietto</h1>
+
+        <form id="ticket" action="">
+            <!-- <input id="name" type="text" required> -->
+            <input id="travel" type="number" required>
+            <!-- <input id="age"  type="number"> -->
+            <select name="" id="age" required>Età
+                <option value="1">Ho meno di 18 anni</option>
+                <option value="2">Ho tra i 18 e i 65 anni</option>
+                <option value="3">Ho più di 65 anni</option>
+            </select>
+            <p>Il costo del biglietto è di 0,21&euro; per Km</p>
+            <span class="price"></span>
+            <button>Calcola prezzo</button>
+        </form>
+    </div>
+    <script src="script/script.js"></script>
+</body>
+</html>
